@@ -1,0 +1,121 @@
+body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    margin: 0;
+    background-color: #f0f2f5;
+    color: #333;
+}
+
+h1 {
+    color: #1c1e21;
+    margin-bottom: 24px;
+}
+
+#app-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 30px;
+    align-items: flex-start;
+}
+
+#simulation-world {
+    width: 300px;
+    height: 500px;
+    background-color: #ffffff;
+    border: 2px solid #ccd0d5;
+    position: relative;
+    overflow: hidden;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    border-radius: 8px;
+}
+
+#marble {
+    width: 40px;
+    height: 40px;
+    background: radial-gradient(circle at 12px 12px, #87CEEB, #1E90FF);
+    border-radius: 50%;
+    position: absolute;
+    left: calc(50% - 20px);
+    top: 0px; /* Initial position will be set by JS */
+    box-shadow: 2px 2px 5px rgba(0,0,0,0.3);
+}
+
+#controls {
+    background-color: #ffffff;
+    padding: 20px 25px;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    width: 280px;
+}
+
+h2 {
+    text-align: center;
+    margin-top: 0;
+    margin-bottom: 20px;
+    color: #1c1e21;
+    border-bottom: 1px solid #e0e0e0;
+    padding-bottom: 10px;
+}
+
+.form-group {
+    margin-bottom: 15px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 5px;
+    font-size: 14px;
+    color: #606770;
+}
+
+.form-group input {
+    width: 100%;
+    padding: 8px;
+    box-sizing: border-box;
+    border: 1px solid #ccd0d5;
+    border-radius: 4px;
+    font-size: 16px;
+}
+
+.form-buttons {
+    margin-top: 20px;
+    display: flex;
+    gap: 10px;
+}
+
+.form-buttons button {
+    flex-grow: 1;
+    padding: 10px;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.2s, transform 0.1s;
+}
+
+.form-buttons button:active {
+    transform: scale(0.98);
+}
+
+#start-btn {
+    background-color: #1877f2;
+    color: white;
+}
+
+#start-btn:hover {
+    background-color: #166fe5;
+}
+
+#reset-btn {
+    background-color: #e4e6eb;
+    color: #4b4f56;
+}
+
+#reset-btn:hover {
+    background-color: #d8dade;
+}
